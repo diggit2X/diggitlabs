@@ -5,18 +5,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Diggit Labs –By Shourya Trivedi</title>
 
-<meta name="description" content="Welcome to Diggit Labs, Shourya Trivedi is the creator of Diggit Labs, an independent technology brand building software projects, apps and experiments, including WhoTo.">.">
+<meta name="description" content="Welcome to Diggit Labs, Shourya Trivedi is the creator of Diggit Labs, an independent technology brand building software projects, apps and experiments, including WhoTo.">
   <meta name="theme-color" content="#101010">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="style.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Diggit Labs",
-  "alternateName": "diggit labs",
-  "url": "https://diggit2x.github.io/diggitlabs/"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://diggit2x.github.io/diggitlabs/#website",
+      "name": "Diggit Labs",
+      "alternateName": "Diggit Labs",
+      "url": "https://diggit2x.github.io/diggitlabs/",
+      "publisher": {
+        "@id": "https://diggit2x.github.io/diggitlabs/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://diggit2x.github.io/diggitlabs/#organization",
+      "name": "Diggit Labs",
+      "url": "https://diggit2x.github.io/diggitlabs/",
+      "founder": {
+        "@id": "https://diggit2x.github.io/diggitlabs/#shourya"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://diggit2x.github.io/diggitlabs/#shourya",
+      "name": "Shourya Trivedi",
+      "url": "https://diggit2x.github.io/diggitlabs/",
+      "jobTitle": "Creator of Diggit Labs",
+      "worksFor": {
+        "@id": "https://diggit2x.github.io/diggitlabs/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://diggit2x.github.io/diggitlabs/#whoto",
+      "name": "WhoTo",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Android",
+      "description": "A family task-management app for assigning tasks and tracking progress.",
+      "creator": {
+        "@id": "https://diggit2x.github.io/diggitlabs/#organization"
+      }
+    }
+  ]
 }
+</script>
 </script>
 </head>
 <body>
@@ -40,7 +79,7 @@
 <section class="hero">
   <div class="hero-layout">
     <div class="hero-main">
-      <div class="eyebrow">A lab where thoughts and ideas become experiments</div>
+      <div class="eyebrow">A lab where thoughts and ideas become experiments.</div>
       <img class="hero-wordmark" src="assets/diggit-wordmark.png" alt="diggit labs">
       <p class="lead">A space for turning curiosity into projects, experiments and useful digital experiences.</p>
       <div class="actions">
