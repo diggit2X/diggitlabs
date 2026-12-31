@@ -275,4 +275,10 @@ body.lightbox-open { overflow: hidden; }
 }
 .site-footer .footer-email:hover {
   color: #ffffff;
+
+.card-icon img {
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+  display: block;
 }
