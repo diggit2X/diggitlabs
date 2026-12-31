@@ -7,11 +7,55 @@
   <title>WhoTo – Family Task Management App | Diggit Labs</title>
 
   <meta name="description" content="Discover WhoTo, a family task-management app created by Diggit Labs. Assign family tasks, track progress, manage responsibilities and stay connected.">
-
   <meta name="theme-color" content="#101010">
   <link rel="canonical" href="https://diggit2x.github.io/diggitlabs/whoto.html">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="style.css">
+
+  <style>
+    .whoto-download {
+      margin-top: 75px;
+      padding: clamp(28px, 5vw, 52px);
+      border: 1px solid rgba(105,185,255,.24);
+      border-radius: 24px;
+      background:
+        radial-gradient(circle at top right, rgba(57,136,237,.16), transparent 45%),
+        linear-gradient(135deg, rgba(30,43,67,.9), rgba(18,20,29,.95));
+      text-align: center;
+    }
+
+    .whoto-download h2 {
+      margin-top: 12px;
+    }
+
+    .whoto-download p {
+      max-width: 580px;
+      margin: 14px auto 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .whoto-download .actions {
+      justify-content: center;
+      margin-top: 27px;
+    }
+
+    .download-details {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      margin-top: 23px;
+      color: #aeb8ca;
+      font-size: 12px;
+    }
+
+    .download-details span::before {
+      content: "✓";
+      color: #65d6a1;
+      margin-right: 7px;
+    }
+  </style>
 
   <script type="application/ld+json">
   {
@@ -109,6 +153,7 @@
         <div class="kicker">What it offers</div>
         <h2>Built for everyday family life.</h2>
       </div>
+
       <p class="muted gallery-note">
         Explore the actual WhoTo app screens.
       </p>
@@ -210,6 +255,43 @@
     </div>
   </section>
 
+  <!-- DOWNLOAD WHOTO -->
+  <section class="whoto-download" id="download">
+    <div class="kicker">Available now</div>
+
+    <h2>Get <span class="gradient-text">WhoTo.</span></h2>
+
+    <p>
+      Ready to organise your family's responsibilities?
+      Download the latest stable Android release of WhoTo.
+    </p>
+
+    <div class="actions">
+      <a class="btn btn-primary"
+        href="https://github.com/diggit2X/diggitlabs/releases/download/v1.0.0/WhoToV1.apk">
+        ↓ Download APK
+      </a>
+
+      <a class="btn btn-secondary"
+        href="https://github.com/diggit2X/diggitlabs/releases/tag/v1.0.0"
+        target="_blank" rel="noopener noreferrer">
+        View release details
+      </a>
+    </div>
+
+    <div class="download-details">
+      <span>Version 1.0.0</span>
+      <span>Android</span>
+      <span>Stable release</span>
+      <span>18 MB</span>
+    </div>
+
+    <p>
+      Android may display a security warning when installing apps downloaded
+      outside Google Play. Only install APKs from sources you trust.
+    </p>
+  </section>
+
   <section class="coming-next">
     <div class="card-icon">✳</div>
     <div>
@@ -225,8 +307,10 @@
 <div class="lightbox" id="screenshot-lightbox"
   aria-hidden="true" role="dialog" aria-modal="true"
   aria-label="Screenshot preview">
+
   <button class="lightbox-close" type="button"
     aria-label="Close image preview">×</button>
+
   <figure class="lightbox-figure">
     <img src="" alt="">
     <figcaption></figcaption>
@@ -239,7 +323,7 @@
   <a class="footer-email" href="mailto:diggit.labsx@gmail.com">
     diggit.labsx@gmail.com
   </a>
-  <span>© <span data-year>2026</span> Diggit Labs</span>
+  <span>© <span data-year>2027</span> Diggit Labs</span>
 </footer>
 
 <script src="script.js"></script>
