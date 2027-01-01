@@ -7,46 +7,13 @@
 
   <title>WhoTo – Family Task Management App | Diggit Labs</title>
 
-  <meta name="description" content="Discover WhoTo, a family task-management app created by Diggit Labs. Assign family tasks, track progress and organise family responsibilities.">
+  <meta name="description" content="Discover WhoTo, a family task-management app created by Diggit Labs. Assign family tasks, track progress, manage responsibilities and stay connected.">
   <meta name="theme-color" content="#101010">
   <link rel="canonical" href="https://diggit2x.github.io/diggitlabs/whoto.html">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="stylesheet" href="style.css">
 
   <style>
-    html {
-      scroll-behavior: smooth;
-      scroll-padding-top: 90px;
-    }
-
-    /* WhoTo showcase image */
-
-    .whoto-showcase {
-      width: 100%;
-      max-width: 1100px;
-      margin: 55px auto 0;
-    }
-
-    .whoto-showcase img {
-      display: block;
-      width: 100%;
-      height: auto;
-      border-radius: 22px;
-    }
-
-    /* Buttons below showcase */
-
-    .whoto-hero-actions {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 18px;
-      margin: 30px auto 75px;
-    }
-
-    /* Download section */
-
     .whoto-download {
       margin-top: 75px;
       padding: clamp(28px, 5vw, 52px);
@@ -90,25 +57,19 @@
       margin-right: 7px;
     }
 
-    @media (max-width: 600px) {
-      .whoto-showcase {
-        margin-top: 30px;
-      }
+    /* Hero download button */
 
-      .whoto-showcase img {
-        border-radius: 14px;
-      }
+    .whoto-hero-actions {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 18px;
+      margin-top: 25px;
+    }
 
-      .whoto-hero-actions {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 14px;
-        margin: 24px auto 55px;
-      }
-
-      .whoto-hero-actions a {
-        text-align: center;
-      }
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 90px;
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -141,7 +102,6 @@
 
 <header class="site-header">
   <div class="nav-wrap">
-
     <a class="brand" href="index.html" aria-label="Diggit Labs home">
       <img class="brand-mark" src="assets/diggit-mark.png" alt="">
       <img class="brand-word" src="assets/diggit-wordmark.png" alt="diggit labs">
@@ -155,37 +115,82 @@
       <a href="about.html">About Me</a>
       <a href="contact.html">Contact</a>
     </nav>
-
   </div>
 </header>
 
 <main class="page-enter projects-page">
 
-  <!-- WHO TO SHOWCASE IMAGE -->
+  <!-- HERO SECTION -->
 
-  <section class="whoto-showcase">
-
-    <img
-      src="assets/whoto/WhoToShowcase.png"
-      alt="WhoTo by Diggit Labs — family task management app showcase"
-      fetchpriority="high"
-    >
-
+  <section class="page-intro">
+    <div class="kicker">A Diggit Labs project</div>
+    <h1>Meet <span class="gradient-text">WhoTo.</span></h1>
+    <p class="lead">
+      Your family. Your tasks. One place.
+      A family task-management app designed to make shared responsibilities
+      easier to organise and track.
+    </p>
   </section>
 
-  <!-- HERO BUTTONS -->
+  <!-- FEATURED PROJECT -->
 
-  <div class="whoto-hero-actions">
+  <section class="whoto-feature">
 
-    <a class="btn btn-secondary" href="#features">
-      Explore the features ↓
-    </a>
+    <div class="whoto-feature-copy">
 
-    <a class="btn btn-primary" href="#download">
-      Can't wait? Download now →
-    </a>
+      <div class="feature-topline">
+        <span class="status-dot"></span>
+        Featured project
+        <span class="feature-divider">/</span>
+        Android app
+      </div>
 
-  </div>
+      <h2>Who<span class="gradient-text">To</span></h2>
+
+      <p class="whoto-tagline">
+        Making family responsibilities easier.
+      </p>
+
+      <p class="whoto-description">
+        WhoTo brings family tasks into one shared space.
+        Create tasks, assign them to family members, track completion
+        and keep everyone connected.
+      </p>
+
+      <div class="pills">
+        <span class="pill">Android</span>
+        <span class="pill">Kotlin</span>
+        <span class="pill">Firebase</span>
+      </div>
+
+      <!-- HERO ACTIONS -->
+
+      <div class="whoto-hero-actions">
+
+        <a class="btn btn-secondary" href="#features">
+          Explore the features ↓
+        </a>
+
+        <a class="btn btn-primary" href="#download">
+          Can't wait? Download now →
+        </a>
+
+      </div>
+
+    </div>
+
+    <button class="feature-image-button" type="button"
+      data-lightbox="assets/whoto/05-family-dashboard.jpg"
+      data-caption="WhoTo — Family dashboard">
+
+      <img src="assets/whoto/05-family-dashboard.jpg"
+        alt="WhoTo family dashboard showing tasks and family progress">
+
+      <span class="image-hint">Click to expand ↗</span>
+
+    </button>
+
+  </section>
 
   <!-- FEATURES GALLERY -->
 
@@ -339,13 +344,17 @@
 
       <a class="btn btn-primary"
         href="https://github.com/diggit2X/diggitlabs/releases/download/v1.0.0/WhoToV1.apk">
+
         ↓ Download APK
+
       </a>
 
       <a class="btn btn-secondary"
         href="https://github.com/diggit2X/diggitlabs/releases/tag/v1.0.0"
         target="_blank" rel="noopener noreferrer">
+
         View release details
+
       </a>
 
     </div>
@@ -359,7 +368,7 @@
 
     <p>
       Android may display a security warning when installing apps downloaded
-      outside Google Play. Only install APKs from sources you trust.
+      outside Google Play. We can assure this is 100% safe.
     </p>
 
   </section>
@@ -373,7 +382,7 @@
     <div>
       <div class="kicker">Made at Diggit Labs</div>
 
-      <h3>Ideas into experiments.</h3>
+      <h3>Ideas into Reality.</h3>
 
       <p>
         WhoTo is a project created by Shourya Trivedi at Diggit Labs.
@@ -410,7 +419,7 @@
 
   <strong>Diggit Labs</strong>
 
-  <span>Exploring technology, building the future.</span>
+  <span>Where ideas become reality.</span>
 
   <a class="footer-email" href="mailto:diggit.labsx@gmail.com">
     diggit.labsx@gmail.com
